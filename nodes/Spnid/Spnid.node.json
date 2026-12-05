@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-spnid.spnid",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://spnid.com/developers/guides"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://spnid.com/developers/guides"
+			}
+		]
+	}
+}

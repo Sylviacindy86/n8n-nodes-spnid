@@ -1,0 +1,55 @@
+{
+	"name": "n8n-nodes-spnid",
+	"version": "0.1.1",
+	"description": "n8n nodes for the Spnid marketplace API: listings, orders, categories and signed order webhooks",
+	"license": "MIT",
+	"homepage": "https://spnid.com/developers/guides",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"spnid",
+		"marketplace"
+	],
+	"author": {
+		"name": "Spnid",
+		"email": "support@spnid.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Sylviacindy86/n8n-nodes-spnid.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease",
+		"test": "n8n-node build && node --test \"test/*.test.js\""
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/SpnidApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Spnid/Spnid.node.js",
+			"dist/nodes/SpnidTrigger/SpnidTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
